@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Geetha Help"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Modes Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modes"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Passive Mode: Continuously detects objects, scenes, and text automatically\n• Active Mode: Responds to voice commands and questions"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Voice Commands Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voice Commands"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fixed Commands:\n• &quot;Describe scene&quot; - Full scene analysis\n• &quot;Detect objects&quot; or &quot;What's around me&quot; - Object detection\n• &quot;Read text&quot; or &quot;Read sign&quot; - OCR text recognition\n\nFree Questions:\n• Ask any question about what you see\n• Geetha will analyze the scene and answer"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Features Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Features"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Object Detection: Identifies objects in real-time\n• Scene Recognition: Recognizes environments and places\n• Text Recognition: Reads text from signs and documents\n• Multilingual Support: English, Hindi, Telugu, Kannada, Tamil, Malayalam\n• Obstacle Detection: Vibrates for nearby obstacles\n• AI Integration: OpenAI GPT for intelligent responses"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Settings Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Language Selection: Choose your preferred language\n• Detection Interval: Set how often to detect (1-5 seconds)\n• Vibration: Toggle obstacle vibration alerts\n• Auto-read Text: Automatically read detected text\n• OpenAI API: Configure API key for AI responses"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Tips Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tips"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Hold device steady for better detection\n• Ensure good lighting for accurate results\n• Speak clearly for voice commands\n• Keep camera lens clean\n• Use in well-lit environments for best OCR results"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Emergency Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emergency"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Press SOS button for emergency assistance\n• App will attempt to call emergency services\n• Location will be shared if available\n• Vibration alerts for nearby obstacles"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
